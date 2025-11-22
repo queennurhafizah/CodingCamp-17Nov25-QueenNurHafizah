@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>QueenNH Profile</title>
+  </head>
+
+  <body class="font-sans bg-white text-black">
+
+    <!-- NAVBAR -->
+    <nav class="fixed w-full top-0 left-0 z-50 bg-transparent backdrop-blur-sm">
+      <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+
+        <!-- Profile -->
+        <img src="/img/profile.jpg" class="w-10 h-10 rounded-full" />
+
+        <!-- Menu -->
+        <ul class="hidden md:flex space-x-6 text-white">
+          <li><a href="#hero" class="hover:text-[#FF9F31]">Home</a></li>
+          <li><a href="#about" class="hover:text-[#FF9F31]">About</a></li>
+          <li><a href="#skills" class="hover:text-[#FF9F31]">Skills</a></li>
+          <li><a href="#contact" class="hover:text-[#FF9F31]">Contact</a></li>
+        </ul>
+
+        <!-- Icons -->
+        <div class="flex space-x-4">
+          <a href="https://github.com/queennurhafizah"><img src="/img/github.png" class="w-8"></a>
+          <a href="https://api.whatsapp.com/send/?phone=628249625724&text&type=phone_number&app_absent=0"><img src="/img/wa.png" class="w-8"></a>
+          <a href="https://www.instagram.com/queennrhfzh/?hl=af"><img src="/img/ig.png" class="w-8"></a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero" class="min-h-screen flex items-center bg-[#FF9F31] pt-20">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 items-center gap-10 p-6">
+        <div>
+          <h1 class="text-4xl md:text-5xl font-bold text-white italic">
+            Halo <span id="userName" class="text-black">Guys</span>
+          </h1>
+          <p class="text-3xl mt-3 text-white italic">I'm Queen</p>
+
+          <button
+            onclick="scrollToAbout()"
+            class="mt-6 px-6 py-3 bg-white text-[#FF9F31] rounded-full font-semibold italic hover:bg-gray-100"
+          >
+            Explore
+          </button>
+        </div>
+
+        <div class="flex justify-center">
+          <img src="/img/lp.png" class="rounded-lg" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-20 bg-gradient-to-b from-[#FF9F31] to-[#5E26A2] text-white">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 p-6">
+        <div class="flex justify-center">
+          <img src="/img/about.jpg" class="rounded-full object-cover" style="width: clamp(200px, 30vw, 350px)"/>
+        </div>
+        <div>
+          <h2 class="text-4xl font-bold italic mb-10">About Me</h2>
+          <p class="text-lg leading-relaxed italic">
+            Hi, my name is Queen Nur Hafizah, just call me Queen. I'm a student at SMK Telkom Malang majoring in Software Engineering. I'm interested in technology because it can help me, especially in this era. It also improves my soft skills such as leadership, communication, teamwork, and so on.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-20 bg-[#5E26A2] text-white">
+      <div class="max-w-6xl mx-auto p-6">
+        <h2 class="text-4xl font-bold italic mb-10">Skills</h2>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 items-center">
+          <!-- Skill Item -->
+          <div class="flex items-center gap-3 bg-white bg-opacity-10 p-3 rounded-lg">
+            <img src="/img/html.png" class="w-8">
+            <span class="italic">HTML</span>
+          </div>
+
+          <div class="flex items-center gap-3 bg-white bg-opacity-10 p-3 rounded-lg">
+            <img src="img/css.png" class="w-8">
+            <span class="italic">CSS</span>
+          </div>
+
+          <div class="flex items-center gap-3 bg-white bg-opacity-10 p-3 rounded-lg">
+            <img src="/img/js.jpg" class="w-8">
+            <span class="italic">JavaScript</span>
+          </div>
+
+          <div class="flex items-center gap-3 bg-white bg-opacity-10 p-3 rounded-lg">
+            <img src="/img/ts.jpg" class="w-8">
+            <span class="italic">TypeScript</span>
+          </div>
+
+          <div class="flex items-center gap-3 bg-white bg-opacity-10 p-3 rounded-lg">
+            <img src="img/java.png" class="w-8">
+            <span class="italic">Java</span>
+          </div>
+
+          <div class="flex items-center gap-3 bg-white bg-opacity-10 p-3 rounded-lg">
+            <img src="/img/download-removebg-preview.png" class="w-8">
+            <span class="italic">Tailwind CSS</span>
+          </div>
+
+          <div class="flex items-center gap-3 bg-white bg-opacity-10 p-3 rounded-lg">
+            <img src="/img/postman.png" class="w-8">
+            <span class="italic">Postman</span>
+          </div>
+
+          <div class="flex items-center gap-3 bg-white bg-opacity-10 p-3 rounded-lg">
+            <img src="/img/prisma.png" class="w-8">
+            <span class="italic">Prisma</span>
+          </div>
+
+          <div class="flex items-center gap-3 bg-white bg-opacity-10 p-3 rounded-lg">
+            <img src="/img/github.png" class="w-8">
+            <span class="italic">GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MESSAGE ME -->
+    <section id="contact" class="py-20 bg-gradient-to-b from-[#5E26A2] to-white text-white">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 p-6">
+
+        <!-- FORM -->
+        <form id="messageForm" class="space-y-4">
+          <h2 class="text-4xl font-bold italic mb-4">Message Me</h2>
+
+          <input class="w-full p-3 rounded text-black" type="text" id="name" placeholder="Name" required />
+          <input class="w-full p-3 rounded text-black" type="email" id="email" placeholder="Email" required />
+          <input class="w-full p-3 rounded text-black" type="date" id="date" required />
+          <textarea class="w-full p-3 rounded text-black" id="message" placeholder="Message" required></textarea>
+
+          <button class="px-6 py-3 bg-white text-[#5E26A2] rounded font-semibold italic">Send</button>
+        </form>
+
+        <!-- RESULT -->
+        <div id="resultCard" class="hidden p-6 bg-white text-black rounded-lg shadow">
+          <h3 class="text-2xl font-bold italic mb-4">Your Message:</h3>
+          <p id="resultName"></p>
+          <p id="resultEmail"></p>
+          <p id="resultDate"></p>
+          <p id="resultMessage"></p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="w-full py-2 bg-white border-t">
+        <p class="text-center text-[10px] text-gray-600">© 2025 QueenNH</p>
+    </footer>
+
+
+    <script src="/js/script.js"></script>
+  </body>
+</html>
